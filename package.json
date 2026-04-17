@@ -1,0 +1,11 @@
+{
+  "name": "quran-flow-backend",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "hono": "^4.0.0",
+    "@hono/node-server": "^1.8.0"
+  }
+}
